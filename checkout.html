@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Checkout - ShopSphere</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; background:#f0f2f5; }
+    header { background:#1a73e8; color:white; padding:20px; text-align:center; }
+    nav { background:#333; padding:12px; text-align:center; }
+    nav a { color:white; text-decoration:none; margin:15px; font-weight:bold; }
+    nav a:hover { color:#ffcc00; }
+    .checkout { margin:20px; padding:20px; background:white; border-radius:10px; }
+    input, button { display:block; margin:10px 0; padding:10px; width:100%; }
+    button { background:#1a73e8; color:white; border:none; border-radius:5px; cursor:pointer; }
+    button:hover { background:#155ab6; }
+    footer { background:#1a73e8; color:white; padding:15px; text-align:center; margin-top:20px; }
+  </style>
+  <script>
+    function placeOrder() {
+      localStorage.removeItem("cart");
+      alert("✅ Your order has been placed successfully!");
+      window.location.href = "index.html";
+    }
+  </script>
+</head>
+<body>
+  <header>
+    <h1>Checkout</h1>
+  </header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="cart.html">Cart</a>
+    <a href="checkout.html">Checkout</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <div class="checkout">
+    <h3>Enter Shipping Details</h3>
+    <input type="text" placeholder="Full Name" required>
+    <input type="text" placeholder="Address" required>
+    <input type="text" placeholder="City" required>
+    <input type="number" placeholder="Phone Number" required>
+    <button onclick="placeOrder()">Place Order</button>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 ShopSphere 🌍 | Designed in Notepad</p>
+  </footer>
+</body>
+</html>
